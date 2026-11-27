@@ -1,0 +1,16 @@
+[
+  {
+    "id": "ap-1",
+    "purpose": "browse",
+    "actual_factors": "none",
+    "max_age": 0,
+    "actor_match": "organization_member"
+  },
+  {
+    "id": "ap-2",
+    "purpose": "issue",
+    "actual_factors": "possession,knowledge",
+    "max_age": 10,
+    "actor_match": "same_employee"
+  }
+]

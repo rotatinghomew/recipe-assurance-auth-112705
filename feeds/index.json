@@ -1,0 +1,14 @@
+{
+  "time_origin": "2026-11-27T00:00:00Z",
+  "time_unit": "minute",
+  "sample_ref": "assertions/o01",
+  "sources": {
+    "identity": "机构名录",
+    "methods": "配方台身份管理员",
+    "assertions": "本地登录方",
+    "recipes": "测土配方台",
+    "corrections": "认证来源管理员",
+    "assurance_policy": "配方台业务约定",
+    "step_up": "配方台交互登记"
+  }
+}

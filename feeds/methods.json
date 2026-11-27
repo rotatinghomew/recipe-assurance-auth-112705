@@ -1,0 +1,50 @@
+[
+  {
+    "id": "m1",
+    "issuer": "samlagri",
+    "raw_method": "smartcard",
+    "recognized_factor": "possession",
+    "expires_after": 10,
+    "current_trust": "yes"
+  },
+  {
+    "id": "m2",
+    "issuer": "samlagri",
+    "raw_method": "interact-pin",
+    "recognized_factor": "knowledge",
+    "expires_after": 10,
+    "current_trust": "yes"
+  },
+  {
+    "id": "m3",
+    "issuer": "samlagri",
+    "raw_method": "daily-mobile",
+    "recognized_factor": "possession",
+    "expires_after": 10,
+    "current_trust": "yes"
+  },
+  {
+    "id": "m4",
+    "issuer": "north-oidc",
+    "raw_method": "hwkey",
+    "recognized_factor": "possession",
+    "expires_after": 10,
+    "current_trust": "yes"
+  },
+  {
+    "id": "m5",
+    "issuer": "north-oidc",
+    "raw_method": "password",
+    "recognized_factor": "knowledge",
+    "expires_after": 10,
+    "current_trust": "yes"
+  },
+  {
+    "id": "m6",
+    "issuer": "north-oidc",
+    "raw_method": "mobile",
+    "recognized_factor": "possession",
+    "expires_after": 10,
+    "current_trust": "yes"
+  }
+]

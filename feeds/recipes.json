@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rp-1",
+    "verification_ref": "sr-1",
+    "organization": "coop-cedar",
+    "employee": "li-19",
+    "created": 30,
+    "purpose": "issue",
+    "deadline": 60,
+    "collected_at": null
+  },
+  {
+    "id": "rp-2",
+    "verification_ref": "sr-2",
+    "organization": "coop-olive",
+    "employee": "li-19",
+    "created": 31,
+    "purpose": "issue",
+    "deadline": 60,
+    "collected_at": 42
+  },
+  {
+    "id": "rp-3",
+    "verification_ref": "sr-3",
+    "organization": "coop-cedar",
+    "employee": "li-19",
+    "created": 40,
+    "purpose": "issue",
+    "deadline": 70,
+    "collected_at": 44
+  }
+]

@@ -1,0 +1,16 @@
+[
+  {
+    "id": "co-1",
+    "method_ref": "m6",
+    "not_trusted_since": 37,
+    "received": 50,
+    "note": "provider_review"
+  },
+  {
+    "id": "co-2",
+    "method_ref": "m3",
+    "not_trusted_since": 30,
+    "received": 53,
+    "note": "scope_review"
+  }
+]

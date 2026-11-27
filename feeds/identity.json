@@ -1,0 +1,52 @@
+[
+  {
+    "id": "id-a",
+    "issuer": "samlagri",
+    "subject": "u19",
+    "person": "li-19",
+    "organization": "coop-cedar",
+    "audience": "fert-lab",
+    "starts": 1,
+    "ends": 100
+  },
+  {
+    "id": "id-b",
+    "issuer": "north-oidc",
+    "subject": "u88",
+    "person": "li-19",
+    "organization": "coop-cedar",
+    "audience": "fert-lab",
+    "starts": 4,
+    "ends": 100
+  },
+  {
+    "id": "id-c",
+    "issuer": "north-oidc",
+    "subject": "u11",
+    "person": "li-19",
+    "organization": "coop-olive",
+    "audience": "fert-lab",
+    "starts": 4,
+    "ends": 100
+  },
+  {
+    "id": "id-d",
+    "issuer": "samlagri",
+    "subject": "u19",
+    "person": "li-19",
+    "organization": "coop-olive",
+    "audience": "fert-lab",
+    "starts": 5,
+    "ends": 100
+  },
+  {
+    "id": "id-e",
+    "issuer": "north-oidc",
+    "subject": "u19",
+    "person": "li-20",
+    "organization": "coop-cedar",
+    "audience": "fert-lab",
+    "starts": 3,
+    "ends": 100
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "s01",
+    "issuer": "samlagri",
+    "subject": "u19",
+    "audience": "fert-lab",
+    "organization": "coop-cedar",
+    "auth_event": "interactive-a",
+    "session": "sess-1",
+    "request": null,
+    "factors": "smartcard@24,interact-pin@24",
+    "issued_at": 25
+  },
+  {
+    "id": "s02",
+    "issuer": "samlagri",
+    "subject": "u19",
+    "audience": "fert-lab",
+    "organization": "coop-cedar",
+    "auth_event": "interactive-b",
+    "session": "sess-1",
+    "request": "sr-1",
+    "factors": "interact-pin@35,daily-mobile@9",
+    "issued_at": 36
+  },
+  {
+    "id": "o01",
+    "issuer": "north-oidc",
+    "subject": "u88",
+    "audience": "fert-lab",
+    "organization": "coop-cedar",
+    "auth_event": "interactive-c",
+    "session": "sess-3",
+    "request": "sr-1",
+    "factors": "hwkey@39,password@39",
+    "issued_at": 40
+  },
+  {
+    "id": "o02",
+    "issuer": "north-oidc",
+    "subject": "u11",
+    "audience": "fert-lab",
+    "organization": "coop-olive",
+    "auth_event": "interactive-d",
+    "session": "sess-4",
+    "request": "sr-2",
+    "factors": "mobile@39,password@39",
+    "issued_at": 41
+  },
+  {
+    "id": "o03",
+    "issuer": "north-oidc",
+    "subject": "u19",
+    "audience": "fert-other",
+    "organization": "coop-cedar",
+    "auth_event": "interactive-e",
+    "session": "sess-5",
+    "request": "sr-1",
+    "factors": "hwkey@35,password@35",
+    "issued_at": 36
+  },
+  {
+    "id": "s04",
+    "issuer": "samlagri",
+    "subject": "u19",
+    "audience": "fert-lab",
+    "organization": "coop-cedar",
+    "auth_event": "interactive-f",
+    "session": "sess-1",
+    "request": "sr-3",
+    "factors": "smartcard@43,interact-pin@43",
+    "issued_at": 43
+  }
+]
